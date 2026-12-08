@@ -1,5 +1,9 @@
 # Neon Rooftop Derby
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/19556523308ding-ship-it/neon-rooftop-derby/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/19556523308ding-ship-it/neon-rooftop-derby/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete 5v5 soccer game on a floodlit rooftop pitch: **Harbor Teal** (you)
 against **Sunset Coral**, under the city skyline. Built for the make.fun
 "best soccer game" bounty — original teams, art and synthesized sound, no
